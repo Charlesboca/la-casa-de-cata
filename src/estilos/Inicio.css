@@ -847,3 +847,51 @@
   }
 }
 
+.seccion-navidad-home {
+  width: 100%;
+  margin: 0 auto 1.5rem;
+  padding: 0;
+}
+
+.contenedor-banner-navidad {
+  position: relative;
+  width: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.imagen-banner-navidad {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+
+
+.overlay-navidad {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.btn-descubrir-navidad {
+  display: inline-block;
+  background-color: #14532d;
+  color: #facc15;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 600px) {
+  .btn-descubrir-navidad {
+    padding: 0.55rem 1.1rem;
+    font-size: 0.9rem;
+  }
+}

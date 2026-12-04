@@ -42,6 +42,12 @@ export const categoriasFijas = [
     descripcion: 'Artículos de mercería',
     imagen: '/imagenes/categorias/merceria.webp'
   },
+  {
+    id: '21',
+    nombre: 'Navidad',
+    descripcion: 'Artículos de navidad',
+    imagen: '/imagenes/categorias/navidad.webp'
+  },
    {
     id: '25',
     nombre: 'Personal',
