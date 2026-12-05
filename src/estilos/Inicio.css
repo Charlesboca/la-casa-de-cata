@@ -868,9 +868,6 @@
   object-fit: cover;
 }
 
-
-
-
 .overlay-navidad {
   position: absolute;
   bottom: 16px;
@@ -889,9 +886,20 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+  .overlay-navidad {
+    position: static;
+    transform: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 0.75rem;
+  }
+
   .btn-descubrir-navidad {
-    padding: 0.55rem 1.1rem;
-    font-size: 0.9rem;
+    width: calc(100% - 2rem);
+    max-width: 340px;
+    text-align: center;
+    padding: 0.7rem 1rem;
+    font-size: 0.95rem;
   }
 }
